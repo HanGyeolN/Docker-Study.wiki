@@ -1,0 +1,1 @@
+https://www.44bits.io/ko/post/how-docker-image-work
